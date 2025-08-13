@@ -1,0 +1,6 @@
+path: C:/Users/91977/Desktop/person and stair only detecting/datasets
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names: ["Person", "Stair"]
